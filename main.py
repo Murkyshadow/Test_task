@@ -1,5 +1,5 @@
 import pandas as pd
-from sklearn.datasets import fetch_california_housing
+# from sklearn.datasets import fetch_california_housing
 import seaborn as sns
 from typing import Any, Literal, Callable
 import logging
@@ -116,3 +116,4 @@ if __name__ == '__main__':
     DP = DataPreprocessor(dataframe)
     result = DP.fit_transform(0.25, 'minmax')
     print('\nПреобразованные данные:\n', result)
+
